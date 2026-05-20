@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <!-- Luxury Deep Charcoal Background with squircle rounded corners -->
+  <rect width="512" height="512" rx="128" fill="#111111" />
+  
+  <!-- Subtle circular luxury dial -->
+  <circle cx="256" cy="256" r="216" fill="none" stroke="#C8B195" stroke-width="2" stroke-dasharray="8 8" opacity="0.3" />
+  <circle cx="256" cy="256" r="208" fill="none" stroke="#C8B195" stroke-width="1" opacity="0.15" />
+  
+  <!-- Geometric Editorial 'L' Monogram -->
+  <g transform="translate(16, 0)">
+    <!-- Main stem (Thick, Nude Gold) -->
+    <rect x="196" y="130" width="24" height="236" rx="4" fill="#C8B195" />
+    
+    <!-- Inline light accent (Thin, Soft Alabaster White) -->
+    <rect x="228" y="130" width="6" height="236" rx="2" fill="#FAF9F6" />
+    
+    <!-- Base horizontal foot (Nude Gold) -->
+    <rect x="196" y="342" width="112" height="24" rx="4" fill="#C8B195" />
+    
+    <!-- Accent slice for the base (Soft Alabaster White) -->
+    <rect x="228" y="350" width="80" height="8" rx="2" fill="#FAF9F6" />
+    
+    <!-- Sparkle Diamond Star (Lumière / Light) -->
+    <path d="M 280 180 Q 304 180 304 156 Q 304 180 328 180 Q 304 180 304 204 Q 304 180 280 180 Z" fill="#C8B195" />
+    <!-- Center star glowing dot -->
+    <circle cx="304" cy="180" r="3" fill="#FAF9F6" />
+  </g>
+</svg>
